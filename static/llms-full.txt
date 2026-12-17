@@ -1,6 +1,6 @@
 # Concrete Docs - LLM Full Context
 
-Generated: 2026-12-17T16:40:17.723Z
+Generated: 2026-12-17T16:44:15.660Z
 Source repository: concrete-docs
 Canonical docs URL: https://docs.concrete.xyz/
 
@@ -3468,7 +3468,7 @@ Concrete Protocol follows a multi-phased audit approach to deliver the highest l
 
    - Date: August 19, 2026
    - Auditor: Halborn
-   - [View the full report](https://docs.concrete.xyz/files/Earn-v2-1.6-and-AssetCx-1.4.pdf)
+   - [View the full report](https://docs.concrete.xyz/files/Earn-v2-1.6.pdf)
 
 ## AssetCx 1.4
 
@@ -4641,7 +4641,7 @@ Binary and media assets are indexed by source path and public URL. Their full bi
 - static/files/Earn_V2_1.5__AssetCx_1.3.pdf (7390278 bytes): https://docs.concrete.xyz/files/Earn_V2_1.5__AssetCx_1.3.pdf
 - static/files/Earn_V2_Improvements___SSC.pdf (10153337 bytes): https://docs.concrete.xyz/files/Earn_V2_Improvements___SSC.pdf
 - static/files/Earn-V1-Halborn.pdf (12312616 bytes): https://docs.concrete.xyz/files/Earn-V1-Halborn.pdf
-- static/files/Earn-v2-1.6-and-AssetCx-1.4.pdf (10947486 bytes): https://docs.concrete.xyz/files/Earn-v2-1.6-and-AssetCx-1.4.pdf
+- static/files/Earn-v2-1.6.pdf (10947486 bytes): https://docs.concrete.xyz/files/Earn-v2-1.6.pdf
 - static/files/Earn-v2-1.7-Multi-Asset-Deposit-Vault.pdf (5704966 bytes): https://docs.concrete.xyz/files/Earn-v2-1.7-Multi-Asset-Deposit-Vault.pdf
 - static/files/Earn-v2-Whitelisting-Hook.pdf (10473810 bytes): https://docs.concrete.xyz/files/Earn-v2-Whitelisting-Hook.pdf
 - static/files/harvestRewards-Function-Improvements-SSC.pdf (9923270 bytes): https://docs.concrete.xyz/files/harvestRewards-Function-Improvements-SSC.pdf
