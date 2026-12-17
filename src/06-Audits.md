@@ -46,7 +46,7 @@ Concrete Protocol follows a multi-phased audit approach to deliver the highest l
 
    - Date: August 19, 2026
    - Auditor: Halborn
-   - [View the full report](/files/Earn-v2-1.6-and-AssetCx-1.4.pdf)
+   - [View the full report](/files/Earn-v2-1.6.pdf)
 
 ## AssetCx 1.4
 
