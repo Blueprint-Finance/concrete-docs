@@ -42,11 +42,11 @@ Concrete Protocol follows a multi-phased audit approach to deliver the highest l
    - Auditor: Halborn
    - [View the full report](/files/AssetCX-OFT-and-OFT-Adapter.pdf)
 
-## 1.4 & 1.3 AssetCX Update
+## AssetCX 1.4.1
 
-   - Date: October 14, 2026
+   - Date: October 13, 2026
    - Auditor: Halborn
-   - [View the full report](/files/1.4-and-1.3-AssetCX-Update.pdf)
+   - [View the full report](/files/AssetCX-1.4.1.pdf)
 
 ## Earn v2 1.6
 
