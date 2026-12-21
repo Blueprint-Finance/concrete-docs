@@ -1,6 +1,6 @@
 # Concrete Docs - LLM Full Context
 
-Generated: 2026-12-18T13:01:08.770Z
+Generated: 2026-12-21T17:10:37.414Z
 Source repository: concrete-docs
 Canonical docs URL: https://docs.concrete.xyz/
 
@@ -3464,11 +3464,11 @@ Concrete Protocol follows a multi-phased audit approach to deliver the highest l
    - Auditor: Halborn
    - [View the full report](https://docs.concrete.xyz/files/AssetCX-OFT-and-OFT-Adapter.pdf)
 
-## 1.4 & 1.3 AssetCX Update
+## AssetCX 1.4.1
 
-   - Date: October 14, 2026
+   - Date: October 13, 2026
    - Auditor: Halborn
-   - [View the full report](https://docs.concrete.xyz/files/1.4-and-1.3-AssetCX-Update.pdf)
+   - [View the full report](https://docs.concrete.xyz/files/AssetCX-1.4.1.pdf)
 
 ## Earn v2 1.6
 
@@ -4634,8 +4634,8 @@ Binary and media assets are indexed by source path and public URL. Their full bi
 
 ## .pdf files
 
-- static/files/1.4-and-1.3-AssetCX-Update.pdf (10332741 bytes): https://docs.concrete.xyz/files/1.4-and-1.3-AssetCX-Update.pdf
 - static/files/AssetCT.pdf (5774810 bytes): https://docs.concrete.xyz/files/AssetCT.pdf
+- static/files/AssetCX-1.4.1.pdf (10332345 bytes): https://docs.concrete.xyz/files/AssetCX-1.4.1.pdf
 - static/files/AssetCx-1.4.pdf (5570747 bytes): https://docs.concrete.xyz/files/AssetCx-1.4.pdf
 - static/files/AssetCX-OFT-and-OFT-Adapter.pdf (5490832 bytes): https://docs.concrete.xyz/files/AssetCX-OFT-and-OFT-Adapter.pdf
 - static/files/Async-Implementation.pdf (9946822 bytes): https://docs.concrete.xyz/files/Async-Implementation.pdf
